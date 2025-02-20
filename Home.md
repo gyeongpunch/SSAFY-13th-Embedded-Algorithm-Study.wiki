@@ -4,7 +4,7 @@
 
 ## 1. 로컬에서 커밋 및 푸쉬
 
-### **1. 1정해진 주차의 폴더에 소스 코드 저장**
+### **1.1 정해진 주차의 폴더에 소스 코드 저장**
 
 ![image](https://github.com/user-attachments/assets/3eaebc49-51a9-47c4-9405-cf7775a4a67f)
 
