@@ -21,7 +21,7 @@
 ### 📅 **주차별 우수 코드**
 
 - **1주차:** 없음
-- **2주차:** [링크를 여기에 입력하세요]
+- **2주차:** [스터디 결과](https://github.com/gyeongpunch/SSAFY-13th-Embedded-Algorithm-Study/wiki/2%EC%9B%94-2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94-%EA%B2%B0%EA%B3%BC)
 - **3주차:** [링크를 여기에 입력하세요]
 
 ---
