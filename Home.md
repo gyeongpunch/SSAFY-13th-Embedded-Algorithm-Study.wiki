@@ -20,7 +20,11 @@
 ### 1.2 로컬에서 커밋 및 푸쉬
 
 ![image 1](https://github.com/user-attachments/assets/8fdbcca3-f60c-4f13-9730-23cf372c558b)
-
+```
+git add .
+git commit
+git push
+```
 원하는 파일을 모두 추가했다면 커밋 및 푸쉬를 해주세요.
 
 - **중요!**
