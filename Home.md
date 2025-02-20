@@ -10,7 +10,7 @@
 2. **코드 커밋:** 작성한 코드를 깃허브에 커밋합니다.
 3. **풀 리퀘스트(PR):** 메인 브랜치로 PR을 생성하고, 코드 리뷰를 진행합니다.
 
-👉 [**커밋 및 풀 리퀘스트 방법 안내**](링크를-여기에-입력하세요)
+👉 [**커밋 및 풀 리퀘스트 방법 안내**](https://github.com/gyeongpunch/SSAFY-13th-Embedded-Algorithm-Study/wiki/%EA%B9%83%ED%97%88%EB%B8%8C%EB%A5%BC-%ED%86%B5%ED%95%9C-%EC%8A%A4%ED%84%B0%EB%94%94-%EA%B3%BC%EC%A0%9C-%EC%A0%9C%EC%B6%9C-%EB%B0%A9%EB%B2%95)
 
 ---
 
