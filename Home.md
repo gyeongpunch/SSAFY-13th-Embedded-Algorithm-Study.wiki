@@ -23,7 +23,10 @@
 - **1주차:** 없음
 - **2주차:** [스터디 결과](https://github.com/gyeongpunch/SSAFY-13th-Embedded-Algorithm-Study/wiki/2%EC%9B%94-2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94-%EA%B2%B0%EA%B3%BC)
 - **3주차:** [스터디 결과](https://github.com/gyeongpunch/SSAFY-13th-Embedded-Algorithm-Study/wiki/2%EC%9B%94-3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94-%EA%B2%B0%EA%B3%BC)
-
+### 👉 **스터디 코드 피드백 GPT 프롬프트**
+[GPT 코드 피드백 프롬프트 제작](https://inquisitive-wedelia-473.notion.site/GPT-19ecce47468a8068a6c8ceb8e9784977?pvs=74)
+코드 리뷰 및 피드백을 효율적으로 하기 위해 GPT를 활용하고 있습니다.
+아직 많이 부족하지만 다 함께 개선해나갑시다.
 ---
 
 ## 💬 스터디 규칙
