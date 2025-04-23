@@ -21,7 +21,7 @@
 ### 📅 **주차별 우수 코드**
 
 - **1주차:** [스터디 결과](https://github.com/gyeongpunch/SSAFY-13th-Embedded-Algorithm-Study/wiki/3%EC%9B%94-1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94-%EA%B2%B0%EA%B3%BC)
-- **2주차:** [스터디 결과](https://github.com/gyeongpunch/SSAFY-13th-Embedded-Algorithm-Study/wiki/3%EC%9B%94-2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94-%EA%B2%B0%EA%B3%BC)
+- **2주차:** [스터디 결과](https://github.com/gyeongpunch/SSAFY-13th-Embedded-Algorithm-Study/wiki/4%EC%9B%94-2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94-%EA%B2%B0%EA%B3%BC)
 - **3주차:** [스터디 결과](https://github.com/gyeongpunch/SSAFY-13th-Embedded-Algorithm-Study/wiki/3%EC%9B%94-3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94-%EA%B2%B0%EA%B3%BC)
 - **4주차:** [스터디 결과](https://github.com/gyeongpunch/SSAFY-13th-Embedded-Algorithm-Study/wiki/3%EC%9B%94-4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94-%EA%B2%B0%EA%B3%BC)
 ### 👉 **스터디 코드 피드백 GPT 프롬프트**
